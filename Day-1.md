@@ -1,5 +1,10 @@
 # Přivítání
 
 Ahoj, vítejte u mého prvního tutoriálu, ve kterém si vytvoříme naši první multiplatformní aplikaci v Xamarin Forms.
+K vztvoření tohoto tutoriálu mě inspirovala organizace Czechitas se svým online tutoriálem:
+[Zůstaň doma a naprogramuj si hru](https://www.czechitas.cz/ZustanDoma1). A jelikož mám hodně rád multiplatformní aplikace a framework Xamarin, rozhodl jsem se přispět také svojí maličkostí do vzdělávání sebe i ostatních.
+
+Já jsem se k programování v Xamarinu dostal v roce 2016, když jsem pracoval ve společnosti Diebold Nixdorf, kde jsem vyvynul aplikaci na tvorbu inventur v Xamarin Forms. A protože v dnešní době jsou technologie opravdu dostupné pro každého, můžete si i vy vytvořit svoji aplikaci pro Android a iOS ještě dnes :).
+
 
 
