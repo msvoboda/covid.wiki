@@ -25,4 +25,5 @@ V dialogovém okně bychom měli mít na výběr Mobile App (Xamarin Forms) a kl
 Pojmenujeme si nový projekt: CovidApp
 ![vytvořit nový projekt](http://www.svobo.eu/tutorial/nameproject.png)
 
-a klikneme na tlačítko Create.
+a klikneme na tlačítko Create. Nakonec si vybereme šablonu nové aplikace, pro nás je vhodná šablona Shell. Po stisknutí tlačítka Ok nám Visual Studio vytvoří kostru aplikace, ze které můžeme
+![vytvořit nový projekt](http://www.svobo.eu/tutorial/shellproject.png)
