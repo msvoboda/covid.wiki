@@ -8,5 +8,6 @@ Já jsem se k programování v Xamarinu dostal v roce 2016, když jsem pracoval 
 
 Nejprve si řekněme, co budeme potřebovat za programátorské nástroje: [Visual Studio](https://visualstudio.microsoft.com/cs/vs/community/). Tento nástroj si můžete nainstalovat v komunitní verzi pro studijní účely, pokud se programováním ve visual studiu neživíte. Já se živím jako programátor Java, tak snad to nebude také problé, že využiji tuto komunitní verzi pro tvorbu tohoto tutoriálu.
 
-
+Instalace vývojového prostředí by měla být snadná a intuitivní, dejte si pouze pozor na to, zda máte dostatek prostoru 
+na disku svého počítače. Další věc, na kterou je třeba si dát pozor, je volba instalovaných součástí. My budeme potřebovat součást pro vývoj mobilních aplikací v [.NET Xamarin](https://docs.microsoft.com/cs-cz/xamarin/get-started/installation/windows) - na obrázku znázorněné jako modré X.
 
