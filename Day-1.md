@@ -24,3 +24,5 @@ V dialogovém okně bychom měli mít na výběr Mobile App (Xamarin Forms) a kl
 ![vytvořit nový projekt](http://www.svobo.eu/tutorial/createproject.png)
 Pojmenujeme si nový projekt: CovidApp
 ![vytvořit nový projekt](http://www.svobo.eu/tutorial/nameproject.png)
+
+a klikneme na tlačítko Create.
