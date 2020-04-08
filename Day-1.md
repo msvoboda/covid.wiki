@@ -17,4 +17,7 @@ na disku svého počítače. Další věc, na kterou je třeba si dát pozor, je
 
 Věřím, že jste neměli problém z instalací, pokud ano napište mi na email misak.svobo@gmail.com.
 
-Nyní se můžeme pustit do vytvoření nové aplikace a vydat se vstříc novým dobrodružstvím.
+Nyní se můžeme pustit do vytvoření nové aplikace a vydat se vstříc novým dobrodružstvím. 
+
+Dnes můžeme zakončit vytvořením nového projektu ve Visual Studiu.
+![vytvořit nový projekt](http://www.svobo.eu/tutorial/createproject.png)
