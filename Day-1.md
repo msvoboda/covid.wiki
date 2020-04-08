@@ -6,7 +6,7 @@ K vztvoření tohoto tutoriálu mě inspirovala organizace Czechitas se svým on
 
 Já jsem se k programování v Xamarinu dostal v roce 2016, když jsem pracoval ve společnosti Diebold Nixdorf, kde jsem vyvynul aplikaci na tvorbu inventur v Xamarin Forms. A protože v dnešní době jsou technologie opravdu dostupné pro každého, můžete si i vy vytvořit svoji aplikaci pro Android a iOS ještě dnes :).
 
-Nejprve si řekněme, co budeme potřebovat za programátorské nástroje: Visual Studio od Microsoftu. 
+Nejprve si řekněme, co budeme potřebovat za programátorské nástroje: [Visual Studio](https://visualstudio.microsoft.com/cs/vs/community/). Tento nástroj si můžete nainstalovat v komunitní verzi pro studijní účely, pokud se programováním ve visual studiu neživíte. Já se živím jako programátor Java, tak snad to nebude také problé, že využiji tuto komunitní verzi pro tvorbu tohoto tutoriálu.
 
 
 
