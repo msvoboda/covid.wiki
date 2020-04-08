@@ -14,3 +14,4 @@ Nejprve si řekněme, co budeme potřebovat za programátorské nástroje: [Visu
 Instalace vývojového prostředí by měla být snadná a intuitivní, dejte si pouze pozor na to, zda máte dostatek prostoru 
 na disku svého počítače. Další věc, na kterou je třeba si dát pozor, je volba instalovaných součástí. My budeme potřebovat součást pro vývoj mobilních aplikací v [.NET Xamarin](https://docs.microsoft.com/cs-cz/xamarin/get-started/installation/windows) - na obrázku znázorněné jako modré X.
 
+
