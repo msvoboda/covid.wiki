@@ -1,7 +1,7 @@
 # Přivítání
 
 Ahoj, vítejte u mého prvního tutoriálu, ve kterém si vytvoříme naši první multiplatformní aplikaci v Xamarin Forms.
-K vztvoření tohoto tutoriálu mě inspirovala organizace Czechitas se svým online tutoriálem:
+K vztvoření tohoto tutoriálu jsem se inspiroval u organizace Czechitas, která vydala se online tutoriál:
 [Zůstaň doma a naprogramuj si hru](https://www.czechitas.cz/ZustanDoma1). A jelikož mám hodně rád multiplatformní aplikace a framework Xamarin, rozhodl jsem se přispět také svojí maličkostí do vzdělávání sebe i ostatních. Protože jediné co by se mělo v dnešní době šířit, je vzdělání, nikoliv však viry.
 
 Co budeme programovat? Protože se nacházíme v těžkém období, kdy bojujeme s viry, uděláme si aplikaci na sledování počtu nakažených koronavirem. K dnešnímu dni jsem žádnou takovou aplikaci pro android nenašel.
