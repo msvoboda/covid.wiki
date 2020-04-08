@@ -19,6 +19,8 @@ Věřím, že jste neměli problém z instalací, pokud ano napište mi na email
 
 Nyní se můžeme pustit do vytvoření nové aplikace a vydat se vstříc novým dobrodružstvím. 
 
-Dnes můžeme zakončit vytvořením nového projektu ve Visual Studiu. Z menu File zvolíme volbu New.
+Dnešní práci můžeme zakončit vytvořením nového projektu ve Visual Studiu a přeložením. Z menu File zvolíme volbu New.
 V dialogovém okně bychom měli mít na výběr Mobile App (Xamarin Forms) a klikneme na tlačítko Next.
 ![vytvořit nový projekt](http://www.svobo.eu/tutorial/createproject.png)
+Pojmenujeme si nový projekt: CovidApp
+![vytvořit nový projekt](http://www.svobo.eu/tutorial/nameproject.png)
