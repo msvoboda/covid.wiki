@@ -33,5 +33,5 @@ To by pro dnešní den bylo skoro vše, jen bych chtěl vidět, co moje nová ap
 A teď ještě chceme výsledek vidět, samozřejmě. Máme v zásadě dvě možnosti: spuštění v emulátoru a spuštění ve vašem telefonu. 
 
 1. Emulátor
-![Nový emulátor](http://www.svobo.eu/tutorial/namedevice.png)
+![Nový emulátor](http://www.svobo.eu/tutorial/newdevice.png)
 2. Telefon
