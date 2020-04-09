@@ -7,5 +7,15 @@ Další data najdete na oficiální stránce [ministerstva zdravotnictví](https
 Jsou [zde](https://onemocneni-aktualne.mzcr.cz/api/v1/covid-19) veřejné otevřené datové sady, které je možné využít. Pro aplikaci, kterou píšeme jsou nejvhodnější data ve formátu JSON. POkud si data rozkliknete, uvidíte, že jsou pro vás čitelná. Více se o formátu JSON dozvíte na [Wikipedii](https://cs.wikipedia.org/wiki/JavaScript_Object_Notation). Jedná se o formát, který data zapisuje do objektově orientované strukrury. 
 
 Oficiální data jsou uložena v kolekcích dat, což pro zobrazování jednoduchého přehledu není úplně ideální.
-Dále jsem našel na internetu neoficiální datovou sadu od Petra Pátka na serveru APIFY. 
+Dále jsem našel na internetu neoficiální datovou sadu od Petra Pátka na serveru [APIFY](https://api.apify.com/v2/key-value-stores/K373S4uCFR9W1K8ei/records/LATEST?disableRedirect=true). 
 
+`{
+  "totalTested": 106845,
+  "infected": 5467,
+  "recovered": 301,
+  "deceased": 112,
+  "totalPositiveTests": [
+....
+`
+Máme zde property (vlastnosti) s hodnotami, například property infected s hodnotou 5467 atd.
+Vraťme se nyní k naší apce ve Visual Studiu.
