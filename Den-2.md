@@ -20,6 +20,11 @@ Dále jsem našel na internetu neoficiální datovou sadu od Petra Pátka na ser
 
 Máme zde property (vlastnosti) s hodnotami, například property infected s hodnotou 5467 atd.
 
-Vraťme se nyní k naší apce ve Visual Studiu a podívejme se, jakou má aplikace strukturu, zkrátka kde se co nachází.
+Vraťme se nyní k naší apce ve Visual Studiu a podívejme se, jakou má aplikace strukturu, zkrátka kde se co nachází. 
+Soubory a složky aplikace uvidíte v okně Solution explorer.
 
+![Solution explorer](http://www.svobo.eu/tutorial/solutionexplorer.png)
 
+* CovidApp - Aplikace napsaná v Xamarin Forms
+* CovidApp.Android - Aplikace pro Android, zde je vložená aplikace CovidApp a další platformě specifické úpravy pro Android
+* CovidApp.iOS - Aplikace pro iOS, zde je vložená aplikace CovidApp a další platformě specifické úpravy pro iOS.
