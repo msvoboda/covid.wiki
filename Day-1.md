@@ -29,3 +29,8 @@ a klikneme na tlačítko Create. Nakonec si vybereme šablonu nové aplikace, pr
 ![vytvořit nový projekt](http://www.svobo.eu/tutorial/shellproject.png)
 
 To by pro dnešní den bylo skoro vše, jen bych chtěl vidět co moje nová aplikace dělá. A to myslím nebudu sám. Pojďme si ještě aplikaci přeložit a spustit. Na přeložení aplikace vyberte z menu Build volbu Build solution. Celá operace by měla skončit úspěšně - Rebuild all succeeded.
+
+A teď ještě chceme výsledek vidět, samozřejmě. Máme v zásadě dvě možnosti: spuštění v emulátoru a spuštění ve vašem telefonu. 
+
+1. Emulátor
+2. Telefon
