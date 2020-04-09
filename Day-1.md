@@ -6,7 +6,7 @@ K vztvoření tohoto tutoriálu jsem se inspiroval u organizace Czechitas, kter�
 
 Co budeme programovat? Protože se nacházíme v těžkém období, kdy bojujeme s viry, uděláme si aplikaci na sledování počtu nakažených koronavirem. K dnešnímu dni jsem žádnou takovou aplikaci pro android nenašel.
 
-![Covid-19](http://www.svobo.eu/tutorial/covidapp.jpg)
+![Covid-19](http://www.svobo.eu/tutorial/covidapp.jg)
 
 Já jsem se k programování v Xamarinu dostal v roce 2016, když jsem pracoval ve společnosti Diebold Nixdorf, kde jsem vyvynul aplikaci na tvorbu inventur v Xamarin Forms. A protože v dnešní době jsou technologie opravdu dostupné pro každého, můžete si i vy vytvořit svoji aplikaci pro Android a iOS také vy ještě dnes :).
 
