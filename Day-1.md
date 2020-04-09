@@ -43,3 +43,5 @@ Pokud budete chtít testovat svou aplikaci na mobilním telefonu stejně jako j�
 Vývojářský režim se aktivuje tak, že v menu O telefonu, nebo zkrátka v menu kde se nachází informace o verzích systému android. Pokud 5x poklepete na menu číslo sestavení objeví se vám v menu vývojářský režim. Pak už jen v menu Vývojářské možnosti zapněte možnost Ladění USB. To nám umožní propojit telefon a naše Visual Studio pro ladění aplikace.
 
 ![Run](http://www.svobo.eu/tutorial/runphone.png)
+
+Pokud je vše v pořádku, uvidíte svůj telefon v menu pro spuštění vedle ikonky play.
