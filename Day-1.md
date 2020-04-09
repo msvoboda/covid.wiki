@@ -38,5 +38,8 @@ Pokud chcete používat emulátor, tak si jej musíte nejdříve vytvořit. Obec
 Potvrďte vytvoření emulátoru. Nyní se emulátor přidal do seznamu a stahuje se jeho image. Po stažení image emulátoru se objeví v okně tlačítko Start.
 
 2. Telefon
+
 Pokud budete chtít testovat svou aplikaci na mobilním telefonu stejně jako já. Musíte nejdříve udělat dva kroky - zapnout vývojářský režim ve vašem telefonu a také povolit instalaci aplikací z neznámých zrojů.
 Vývojářský režim se aktivuje tak, že v menu O telefonu, nebo zkrátka v menu kde se nachází informace o verzích systému android. Pokud 5x poklepete na menu číslo sestavení objeví se vám v menu vývojářský režim. Pak už jen v menu Vývojářské možnosti zapněte možnost Ladění USB. To nám umožní propojit telefon a naše Visual Studio pro ladění aplikace.
+
+![Run](http://www.svobo.eu/tutorial/runphone.png)
