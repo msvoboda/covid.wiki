@@ -33,8 +33,8 @@ To by pro dnešní den bylo skoro vše, jen bych chtěl vidět, co moje nová ap
 A teď ještě chceme výsledek vidět, samozřejmě. Máme v zásadě dvě možnosti: spuštění v emulátoru a spuštění ve vašem telefonu. 
 
 1. Emulátor
-Pokud chcete používat emulátor, tak si jej musíme nejdříve vytvořit. Obecně použití emulátoru doporučuji v případě, že máte výkonější počítač s procesorem, který má podporu virtualizace. 
+Pokud chcete používat emulátor, tak si jej musíte nejdříve vytvořit. Obecně použití emulátoru doporučuji v případě, že máte výkonější počítač s procesorem, který má podporu virtualizace. 
 ![Nový emulátor](http://www.svobo.eu/tutorial/newdevice.png)
-Potvrďte vytvoření emulátoru.
+Potvrďte vytvoření emulátoru. Nyní se emulátor přidal do seznamu emulátorů a stahuje se jeho image. Po stažení image emulátoru se objeví v okně tlačítko Start.
 
 2. Telefon
