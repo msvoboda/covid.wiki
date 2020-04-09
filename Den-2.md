@@ -17,5 +17,6 @@ Dále jsem našel na internetu neoficiální datovou sadu od Petra Pátka na ser
   "totalPositiveTests": [
 ....
 `
+
 Máme zde property (vlastnosti) s hodnotami, například property infected s hodnotou 5467 atd.
 Vraťme se nyní k naší apce ve Visual Studiu.
