@@ -1,6 +1,6 @@
 # Začínáme programovat
 
-Jak již jsem zmínil včera budeme zobrazovat aktuální prokázaný počet nakažených, počet testů, mrtvých a uzdravených.
+Jak již jsem zmínil včera, budeme zobrazovat aktuální prokázaný počet nakažených, počet testů, mrtvých a uzdravených.
 Podívejme se tedy, kde budeme číst data. Inspiraci k aplikaci jsem našel na [Koronavirus v CR](https://koronavirusvcr.cz/). Naše aplikace bude vypadat podobně, ale bude jednodušší.
 Další data najdete na oficiální stránce [ministerstva zdravotnictví](https://onemocneni-aktualne.mzcr.cz/covid-19).
 
@@ -8,3 +8,4 @@ Jsou [zde](https://onemocneni-aktualne.mzcr.cz/api/v1/covid-19) veřejné otevř
 
 Oficiální data jsou uložena v kolekcích dat, což pro zobrazování jednoduchého přehledu není úplně ideální.
 Dále jsem našel na internetu neoficiální datovou sadu od Petra Pátka na serveru APIFY. 
+
