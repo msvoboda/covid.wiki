@@ -28,7 +28,7 @@ Pojmenujeme si nový projekt: CovidApp
 a klikneme na tlačítko Create. Nakonec si vybereme šablonu nové aplikace, pro nás je vhodná šablona Shell. Po stisknutí tlačítka Ok nám Visual Studio vytvoří kostru aplikace, ze které budeme vycházet.
 ![vytvořit nový projekt](http://www.svobo.eu/tutorial/shellproject.png)
 
-To by pro dnešní den bylo skoro vše, jen bych chtěl vidět co moje nová aplikace dělá. A to myslím nebudu sám. Pojďme si ještě aplikaci přeložit a spustit. Na přeložení aplikace vyberte z menu Build volbu Build solution. Celá operace by měla skončit úspěšně - Rebuild all succeeded.
+To by pro dnešní den bylo skoro vše, jen bych chtěl vidět, co moje nová aplikace dělá. A to myslím nebudu sám. Pojďme si ještě aplikaci přeložit a spustit. Na přeložení aplikace vyberte z menu Build volbu Build solution. Celá operace by měla skončit úspěšně - Rebuild all succeeded.
 
 A teď ještě chceme výsledek vidět, samozřejmě. Máme v zásadě dvě možnosti: spuštění v emulátoru a spuštění ve vašem telefonu. 
 
