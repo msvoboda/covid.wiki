@@ -1,1 +1,7 @@
-Začínáme programovat.
+# Začínáme programovat
+
+Jak již jsem zmínil včera budeme zobrazovat aktuální prokázaný počet nakažených, počet testů, mrtvých a uzdravených.
+POdívejme se tedy, kde budeme číst data. Inspiraci k aplikaci jsem našel na [Koronavirus v CR](https://koronavirusvcr.cz/). Naše aplikace bude vypadat podobně, ale bude jednodušší.
+Další data najdete na oficiální stránce [ministerstva zdravotnictví](https://onemocneni-aktualne.mzcr.cz/covid-19).
+
+Jsou [zde](https://onemocneni-aktualne.mzcr.cz/api/v1/covid-19) veřejné otevřené datové sady, které je možné využít. Pro aplikaci, kterou píšeme jsou nejvhodnější data ve formátu JSON. POkud si data rozkliknete, uvidíte, že jsou pro vás čitelná. Více se o formátu JSON dozvíte na [Wikipedii](https://cs.wikipedia.org/wiki/JavaScript_Object_Notation). Jedná se o formát, který data zapisuje do objektově orientované strukrury. 
