@@ -29,4 +29,7 @@ Soubory a složky aplikace uvidíte v okně Solution explorer (Průzkumník proj
 * CovidApp.Android - Aplikace pro Android, zde je vložená aplikace CovidApp a další platformě specifické úpravy pro Android
 * CovidApp.iOS - Aplikace pro iOS, zde je vložená aplikace CovidApp a další platformě specifické úpravy pro iOS.
 
-Do projektu CovidApp vytvořte novou složku (folder) a pojmenujte ho Models. Zde si budeme přidávat třidy pro data. Potřebujeme třídu, která popisuje data z datové sady, o které jsme si řekli na začátku dne. Vytvořte nový soubor CovidSummary.cs pro novou třídu CovidSummary.
+Do projektu CovidApp vytvořte novou složku (folder) a pojmenujte ho Models. Zde si budeme přidávat třidy pro data. Potřebujeme třídu, která popisuje data z datové sady, o které jsme si řekli na začátku dne. Vytvořte nový soubor CovidSummary.cs pro novou třídu CovidSummary. Teď mě napadá jedna otázka? Co je to třída?
+
+Třída patří k základním pojmům objektového programování, kde části programu popisujeme pomocí objektů, protože se snažíme programování přiblížit reálnému světu. Proto navrhujeme objekty a ty obsahují atributy a metody. Více o objektovém programování si můžete najít v knihách a jiných tutoriálech.
+
