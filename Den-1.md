@@ -45,3 +45,5 @@ Vývojářský režim se aktivuje tak, že v menu O telefonu, nebo zkrátka v me
 ![Run](http://www.svobo.eu/tutorial/runphone.png)
 
 Pokud je vše v pořádku, uvidíte svůj telefon v menu pro spuštění vedle ikonky play.
+
+Aplikaci si můžete pustit a to je pro dnešek všechno.
