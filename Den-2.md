@@ -70,3 +70,4 @@ Definujeme je jako hodnoty long - celočíselná hodnota
     }
 
 
+Další vlastnosti ve třídě budou kolekce hodnot. Popíšeme si je později.
