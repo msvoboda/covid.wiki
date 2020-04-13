@@ -33,29 +33,36 @@ Do projektu CovidApp vytvořte novou složku (folder) a pojmenujte ho Models. Zd
 
 Třída patří k základním pojmům objektového programování, kde části programu popisujeme pomocí objektů, protože se snažíme programování přiblížit reálnému světu. Proto navrhujeme objekty a ty obsahují atributy a metody. Více o objektovém programování si můžete najít v knihách a jiných tutoriálech.
 
+Přidáme si do třídy několik vlastností (properties) pro hodnoty:
+* totalTested - počet celkově testovaných
+* infected - počet prokázaných nakažených
+* recovered - počet uzdravených
+* deceased - počet mrtvých 
+
+Definujeme je jako hodnoty long - celočíselná hodnota 
      
     public class CovidSummary
     {
 
-        public int totalTested
+        public long totalTested
         {
             get;
             set;
         }
 
-        public int infected
+        public long infected
         {
             get;
             set;
         }
 
-        public int recovered
+        public long recovered
         {
             get;
             set;
         }
 
-        public int deceased
+        public long deceased
         {
             get;
             set;
