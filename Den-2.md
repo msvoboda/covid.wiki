@@ -36,36 +36,25 @@ Třída patří k základním pojmům objektového programování, kde části p
 ` 
     public class CovidSummary
     {
-        /// <summary>
-        /// Tototal tested people
-        /// </summary>
+
         public int totalTested
         {
             get;
             set;
         }
 
-        /// <summary>
-        ///Count people, which were positive tested
-        /// </summary>
         public int infected
         {
             get;
             set;
         }
 
-        /// <summary>
-        ///Count people, which were recovered
-        /// </summary>
         public int recovered
         {
             get;
             set;
         }
 
-        /// <summary>
-        ///Count people, which have been died.
-        /// </summary>
         public int deceased
         {
             get;
